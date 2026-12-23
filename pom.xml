@@ -44,7 +44,7 @@
         <spring-data-aerospike.version>6.4.0</spring-data-aerospike.version>
         <embedded-aerospike.version>4.1.0</embedded-aerospike.version>
         <netty.version>4.2.22.Final</netty.version> <!-- override lower default version in Spring BOM -->
-        <spring-cloud-starter.version>5.1.0</spring-cloud-starter.version>
+        <spring-cloud-starter.version>5.1.1</spring-cloud-starter.version>
         <jackson-2-bom.version>2.23.1</jackson-2-bom.version>
         <rest-assured.version>7.0.0</rest-assured.version>
         <mockito.version>5.25.0</mockito.version>
