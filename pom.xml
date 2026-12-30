@@ -39,7 +39,7 @@
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <aerospike-client.version>10.6.0</aerospike-client.version>
+        <aerospike-client.version>10.7.0</aerospike-client.version>
         <aerospike-reactor-client.version>10.6.0</aerospike-reactor-client.version>
         <spring-data-aerospike.version>6.4.0</spring-data-aerospike.version>
         <embedded-aerospike.version>4.1.0</embedded-aerospike.version>
