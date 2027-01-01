@@ -85,7 +85,7 @@ jobs:
 
   create-release-bundle:
     needs: [extract-version, build-sign-deploy]
-    uses: aerospike/shared-workflows/.github/workflows/reusable_create-release-bundle.yaml@308f37e0cd5c7a6386a99ea7afc379d5a4ea9256 # v5.1.0
+    uses: aerospike/shared-workflows/.github/workflows/reusable_create-release-bundle.yaml@2d5c25e61a55016516634c1c75e465d79ec699b4 # v5.2.0
     with:
       jf-project: ${{ vars.JFROG_PROJECT }}
       jf-build-names: ${{ needs.build-sign-deploy.outputs.jf-build-name }}:${{ needs.build-sign-deploy.outputs.jf-build-id }}
